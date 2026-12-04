@@ -1,0 +1,587 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahul Jangid | Professional Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #263247;
+    line-height: 1.7;
+}
+
+header {
+    background: #101c35;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+.hero {
+    background: linear-gradient(120deg, #101c35, #234477);
+    color: white;
+    padding: 100px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    color: #93c5fd;
+    font-size: 23px;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #dbeafe;
+    margin: 20px 0;
+}
+
+.profile {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: #60a5fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #101c35;
+    font-size: 65px;
+    font-weight: bold;
+    flex-shrink: 0;
+    border: 6px solid white;
+}
+
+.btn {
+    display: inline-block;
+    background: #3b82f6;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin: 10px 8px 0 0;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #142544;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.about {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    border: 1px solid #e5eaf2;
+}
+
+.card h3 {
+    color: #1d4ed8;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #526079;
+    font-size: 14px;
+}
+
+.skills {
+    background: #edf3fc;
+}
+
+.skill {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 10px 17px;
+    border-radius: 20px;
+    margin: 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.experience {
+    border-left: 4px solid #3b82f6;
+    margin: 20px 0;
+    padding: 10px 25px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px #e5e7eb;
+}
+
+.experience h3 {
+    color: #1d4ed8;
+}
+
+.date {
+    color: #64748b;
+    font-size: 14px;
+}
+
+ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.contact {
+    background: #101c35;
+    color: white;
+    text-align: center;
+}
+
+.contact .section-title {
+    color: white;
+}
+
+.contact a {
+    color: #93c5fd;
+    text-decoration: none;
+}
+
+footer {
+    background: #0b1427;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+@media(max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Rahul Jangid.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#analytics">Data Analytics</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+
+<div class="hero" id="home">
+
+    <div>
+        <h2>Hello, I'm</h2>
+        <h1>Rahul Jangid</h1>
+
+        <h2>Aspiring Data Analyst | MBA Finance</h2>
+
+<p>
+I am an MBA Finance graduate with professional experience
+in E-commerce and Business Operations.
+
+Currently building my expertise in Data Analytics using
+Excel, SQL, Python, Power Query and Power BI.
+
+Passionate about transforming raw data into meaningful
+insights and supporting better business decisions.
+</p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+        <a href="https://www.linkedin.com/in/rahul-jangid-ra9001"
+           target="_blank" class="btn">LinkedIn Profile</a>
+    </div>
+
+    <div class="profile">RJ</div>
+
+</div>
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+        <p>
+            I am Rahul Jangid from Jaipur, Rajasthan.
+            I have completed my MBA in Finance from
+            Manglayatan University.
+
+            I have professional experience in E-commerce
+            and Warehouse Operations, including product
+            listings, order processing, inventory management,
+            stock reconciliation and marketplace operations.
+
+            I enjoy learning new technologies and developing
+            my analytical and professional skills.
+        </p>
+    </div>
+
+</section>
+
+<!-- SKILLS SECTION -->
+
+<section class="skills" id="skills">
+
+    <h2 class="section-title">My Professional Skills</h2>
+
+    <div style="text-align:center;">
+
+        <span class="skill">MS Excel (Basic to Advanced)</span>
+        <span class="skill">Google Sheets</span>
+        <span class="skill">Microsoft Outlook</span>
+        <span class="skill">Inventory Management</span>
+        <span class="skill">Order Management</span>
+        <span class="skill">MIS Reporting</span>
+        <span class="skill">Stock Reconciliation</span>
+        <span class="skill">Product Listing</span>
+        <span class="skill">SPF Claim Handling</span>
+        <span class="skill">Women Ethnic Wear Product Knowledge</span>
+        <span class="skill">Shiprocket</span>
+        <span class="skill">Uniware OMS</span>
+
+    </div>
+
+    <h3 style="text-align:center; margin-top:30px;">
+        Marketplace Experience
+    </h3>
+
+    <div style="text-align:center; margin-top:15px;">
+        <span class="skill">Amazon</span>
+        <span class="skill">Flipkart</span>
+        <span class="skill">Meesho</span>
+        <span class="skill">Myntra</span>
+        <span class="skill">Ajio</span>
+        <span class="skill">Nykaa</span>
+        <span class="skill">Shoppers Stop</span>
+        <span class="skill">Shopify</span>
+    </div>
+
+</section>
+
+
+<!-- DATA ANALYTICS LEARNING SECTION -->
+
+<section id="analytics" style="background:#edf3fc;">
+
+    <h2 class="section-title">
+        Data Analytics Skills
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Microsoft Excel</h3>
+            <p>Advanced Excel, Pivot Tables,
+            Data Cleaning, Formulas and Reporting.</p>
+        </div>
+
+        <div class="card">
+            <h3>SQL</h3>
+            <p>MySQL, Joins, Subqueries, CTE,
+            Window Functions and Data Analysis.</p>
+        </div>
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Python Basics, Pandas, NumPy
+            and Data Analysis.</p>
+            <p><b>Currently Learning</b></p>
+        </div>
+
+        <div class="card">
+            <h3>Power BI</h3>
+            <p>Data Visualization, Dashboard
+            Development and DAX.</p>
+            <p><b>Currently Learning</b></p>
+        </div>
+
+        <div class="card">
+            <h3>Power Query</h3>
+            <p>Data Transformation, Data Cleaning
+            and Data Preparation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Data Modeling</h3>
+            <p>Power Pivot, Relationships
+            and Data Models.</p>
+        </div>
+
+    </div>
+
+    <h2 class="section-title" style="margin-top:55px;">
+        My Data Analytics Projects
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Tata Power EV Charging Dashboard</h3>
+
+            <p>
+            Developed an interactive Excel dashboard
+            to analyze EV charging sessions,
+            revenue, customers and station performance.
+            </p>
+
+            <p><b>Tools:</b> Excel, Power Query,
+            Pivot Tables, Data Model</p>
+        </div>
+
+        <div class="card">
+            <h3>SQL Data Analysis Project</h3>
+
+            <p>
+            Practiced business data analysis using
+            MySQL, including customer analysis,
+            order analysis, joins and aggregations.
+            </p>
+
+            <p><b>Tools:</b> MySQL, SQL</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE SECTION -->
+
+<section id="experience">
+
+    <h2 class="section-title">Professional Experience</h2>
+
+    <div class="experience">
+        <h3>Warehouse Executive</h3>
+        <h4>Stylum Mart Private Limited</h4>
+        <p class="date">July 2025 – Present | Sanganer, Jaipur</p>
+
+        <ul>
+            <li>Handling RTV and reverse logistics processes.</li>
+            <li>Managing new stock inward and outward operations.</li>
+            <li>Inventory management and daily stock reconciliation.</li>
+            <li>Receiving stock as per challan and verifying quantities.</li>
+            <li>Updating stock received and issued data in Excel.</li>
+            <li>Performing stock inward on Uniware OMS.</li>
+            <li>Maintaining daily and weekly stock reports.</li>
+            <li>Coordinating with operations and dispatch teams.</li>
+        </ul>
+    </div>
+
+    <div class="experience">
+        <h3>E-commerce Executive</h3>
+        <h4>Wings Lifestyle Pvt. Ltd.</h4>
+        <p class="date">July 2023 – June 2025 | Jaipur</p>
+
+        <ul>
+            <li>Handled daily marketplace operations.</li>
+            <li>Worked on Myntra, Ajio, Nykaa, Shoppers Stop and Shopify.</li>
+            <li>Managed product listings and discounts.</li>
+            <li>Handled PLA ads and SPF claims.</li>
+            <li>Used Shiprocket and Uniware for order fulfillment and stock control.</li>
+        </ul>
+    </div>
+
+    <div class="experience">
+        <h3>E-commerce Assistant (Trainee)</h3>
+        <h4>New Stylish Fashion</h4>
+        <p class="date">June 2021 – May 2023 | Jaipur</p>
+
+        <ul>
+            <li>Learned basic e-commerce industry operations.</li>
+            <li>Assisted with Amazon, Meesho and Flipkart.</li>
+            <li>Worked on product listings and parcel packing.</li>
+            <li>Handled order processing, packaging and order handover.</li>
+            <li>Learned customer service and marketplace rules.</li>
+        </ul>
+    </div>
+
+</section>
+
+<!-- EDUCATION SECTION -->
+
+<section style="background:#edf3fc;" id="education">
+
+    <h2 class="section-title">Education</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>MBA – Finance</h3>
+            <p>Manglayatan University</p>
+            <p>2024 – 2026</p>
+        </div>
+
+        <div class="card">
+            <h3>B.Com (EAFM Hons.)</h3>
+            <p>Commerce College</p>
+            <p>University of Rajasthan | 2021</p>
+        </div>
+
+        <div class="card">
+            <h3>Senior Secondary (12th)</h3>
+            <p>RBSE | 2018</p>
+        </div>
+
+        <div class="card">
+            <h3>Secondary (10th)</h3>
+            <p>RBSE | 2016</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATION SECTION -->
+
+<section id="certifications">
+
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>RSCIT</h3>
+            <p>Rajasthan State Certificate in Information Technology</p>
+        </div>
+
+        <div class="card">
+            <h3>MS Excel</h3>
+            <p>Learn More Channel</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <p>Let's connect and explore professional opportunities.</p>
+
+    <p style="margin-top:20px;">
+        <strong>Email:</strong>
+        <a href="mailto:rahuljangid27112000@gmail.com">
+        rahuljangid27112000@gmail.com</a>
+    </p>
+
+    <p>
+        <strong>Phone:</strong>
+        <a href="tel:+919001144354">+91 9001144354</a>
+    </p>
+
+    <p>
+        <strong>Location:</strong> Jaipur, Rajasthan, India
+    </p>
+
+    <p>
+        <strong>LinkedIn:</strong>
+        <a href="https://www.linkedin.com/in/rahul-jangid-ra9001"
+        target="_blank">Visit My LinkedIn</a>
+    </p>
+
+</section>
+
+<footer>
+    <p>© 2026 Rahul Jangid | Personal Portfolio</p>
+    <p>Designed with HTML, CSS and JavaScript</p>
+</footer>
+
+</body>
+</html>
